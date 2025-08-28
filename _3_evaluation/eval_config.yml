@@ -1,0 +1,3 @@
+baseline: true
+finetuned: true
+eval_set: /Users/wonjin-choi/downloads/evaluation_set

@@ -1,0 +1,7 @@
+/_2_train/saved_models/
+/_2_train/korean_g2.pth
+/_3_evaluation/evaluation_result/
+
+/easyocr/
+
+**/__pycache__/

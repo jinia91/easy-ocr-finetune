@@ -1,0 +1,10 @@
+seed: 1010
+dataset: /Users/wonjin-choi/downloads/sample
+select_data: select_data
+unzip: false
+training: false
+train_images: 3000
+validation: false
+val_images: 100
+evaluation: true
+eval_images: 50
